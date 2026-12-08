@@ -1,0 +1,17 @@
+[general]
+name=Coding Lab Raster Area Calculator
+qgisMinimumVersion=3.16
+description=Calculate raster class areas using satellite presets (Landsat 30m, Sentinel-2 10m/20m/60m, MODIS, Auto-CRS, Custom), automatically reclassify & build Raster Attribute Tables (RAT) when Count is missing, clip & compare against vector boundaries, and export Multi-Year Master CSV change reports.
+version=1.0.0
+author=Ankur Verma (GeoSpatial Coding Lab)
+email=ankurverma7496824037@gmail.com
+homepage=https://ankurverma8295077383-star.github.io/_GIS_SOURCE_SITE_ANKUR_VERMA/
+tracker=https://github.com/ankurverma8295077383-star/raster_area_calculator/issues
+repository=https://github.com/ankurverma8295077383-star/raster_area_calculator
+category=Raster
+icon=icon.svg
+tags=raster,area,landsat,sentinel,rat,reclassify,attribute table,change detection,master csv,coding lab
+experimental=False
+deprecated=False
+has_licence=True
+license=MIT

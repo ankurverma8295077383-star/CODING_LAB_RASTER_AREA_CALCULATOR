@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 56">
+  <defs>
+    <linearGradient id="gclGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e3a8a"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="256" height="52" rx="10" fill="url(#gclGrad)" stroke="#38bdf8" stroke-width="1.5"/>
+  <!-- Globe + Code Emblem -->
+  <circle cx="28" cy="28" r="16" fill="none" stroke="#38bdf8" stroke-width="1.8"/>
+  <ellipse cx="28" cy="28" rx="7" ry="16" fill="none" stroke="#38bdf8" stroke-width="1.2"/>
+  <line x1="12" y1="28" x2="44" y2="28" stroke="#38bdf8" stroke-width="1.2"/>
+  <path d="M22 22 L17 28 L22 34 M34 22 L39 28 L34 34" fill="none" stroke="#22c55e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Brand Text -->
+  <text x="54" y="25" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#ffffff" letter-spacing="0.4">GEOSPATIAL</text>
+  <text x="54" y="41" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#38bdf8" letter-spacing="1.2">CODING LAB</text>
+</svg>
